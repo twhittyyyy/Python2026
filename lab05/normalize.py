@@ -1,0 +1,6 @@
+text = input("Введите текст: ")
+new_text = " ".join(text.split())
+print("Исходная длина:", len(text))
+print("Новая длина:", len(new_text))
+print("Нормализованный текст:", new_text)
+print("Количество слов:", len(new_text.split()))
