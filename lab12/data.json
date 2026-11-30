@@ -1,0 +1,38 @@
+
+[
+    {
+        "id": 1,
+        "title": "Пробежка",
+        "category": "кардио",
+        "amount": 30,
+        "completed": true
+    },
+    {
+        "id": 2,
+        "title": "Силовая тренировка",
+        "category": "силовые",
+        "amount": 45,
+        "completed": false
+    },
+    {
+        "id": 3,
+        "title": "Растяжка",
+        "category": "гибкость",
+        "amount": 20,
+        "completed": true
+    },
+    {
+        "id": 4,
+        "title": "Велотренировка",
+        "category": "кардио",
+        "amount": 40,
+        "completed": false
+    },
+    {
+        "id": 5,
+        "title": "Утренняя зарядка",
+        "category": "общая",
+        "amount": 15,
+        "completed": true
+    }
+]
